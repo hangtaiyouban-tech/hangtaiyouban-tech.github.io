@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://hangtaiyouban-tech.github.io/sitemap.xml
+Sitemap: https://hangtaiyouban-tech.github.io/desk-lab/sitemap.xml
